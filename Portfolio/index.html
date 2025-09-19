@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header>
+    <div class="navbar">
+      <div class="logo">Portfolio</div>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="theme-toggle" id="themeToggle">
+        <i class="sun fa-solid fa-sun"></i>
+        <i class="moon fa-solid fa-moon"></i>
+      </button>
+
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="resume.pdf" target="_blank">Resume</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" class="home">
+      <div class="hero-content">
+        <h1>Hii, I am Daniel Ober</h1>
+        <p>Creative UI Designer & Frontend Developer, I build beautiful, functional websites and digital experiences
+          that stand out. Let's bring your vision to life with clean design and powerful code.</p>
+        <button>Let’s Work Together</button>
+      </div>
+      <div class="hero-image">
+        <img src="https://www.plezi.co/wp-content/uploads/2021/06/visuel-commercial-2.png" />
+      </div>
+    </section>
+  </main>
+
+  <section class="about" id="about">
+    <div class="about-container">
+      <div class="about-image">
+        <img src="https://miro.medium.com/v2/resize:fit:424/1*9K2-QcBqxUwtdPBmXXfrBw.png" alt="Profile Photo" />
+      </div>
+      <div class="about-content">
+        <h1 class="underline-on-scroll">About Me</h1>
+        <h3>Hi, I'm Daniel Ober</h3>
+        <p>
+          I’m a passionate Frontend Developer with a knack for crafting
+          beautiful, user-friendly websites. I enjoy turning complex problems
+          into simple, elegant solutions. Let’s build something great together!
+        </p>
+        <a href="#contact" class="about-btn">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="skills">
+    <div class="skills-header">
+      <h2 class="underline-on-scroll">Technologies</h2>
+      <p>The frontend toolkit I rely on daily</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card"><img
+          src="https://img.freepik.com/free-photo/html-system-websites-concept_23-2150323538.jpg" /></div>
+      <div class="skill-card"><img
+          src="https://th.bing.com/th/id/OIP.zIIzP6-ivhgsQRKWWb_4cQHaE8?r=0&w=930&h=620&rs=1&pid=ImgDetMain&cb=idpwebp2&o=7&rm=3">
+      </div>
+      <div class="skill-card"><img
+          src="https://pictures.alignable.com/eyJidWNrZXQiOiJhbGlnbmFibGV3ZWItcHJvZHVjdGlvbiIsImtleSI6InVzZXJzL3BpY3R1cmVzL29yaWdpbmFsLzM5NzUxNjMvMTU0MDU2OTEyNF9KUy1hcXVhLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTgyLCJoZWlnaHQiOjE4Mn19fQ==">
+      </div>
+      <div class="skill-card"><img
+          src="https://th.bing.com/th/id/R.09f7e582cc95ee07d8522fdf3ba7619f?rik=GCnU0xnbBgXaFQ&riu=http%3a%2f%2fastconsulting.in%2fwp-content%2fuploads%2f2023%2f07%2freact-inscription-against-laptop-and-code-background-technology-concept-learn-react-programming-language-web-development-stockpack-adobe-stock-edited.jpg&ehk=NbfVD5qls9xuxl9UL3u6kbjIxkr5mzV%2fYgH2MKhoinU%3d&risl=&pid=ImgRaw&r=0">
+      </div>
+      <div class="skill-card"><img
+          src="https://th.bing.com/th/id/OIP.bnpFEQVWQPjRkCIYmKYSewHaDt?r=0&w=1200&h=600&rs=1&pid=ImgDetMain&cb=idpwebp2&o=7&rm=3">
+      </div>
+      <div class="skill-card"><img src="https://miro.medium.com/v2/resize:fit:1358/1*A50QrJe9FVBcy27oTJerVA.jpeg"></div>
+      <div class="skill-card"><img src="https://img.freepik.com/premium-vector/responsive-design-icon_23785-1679.jpg">
+      </div>
+      <div class="skill-card"><img
+          src="https://th.bing.com/th/id/OIP.JWD9LmJAWZSol2rs_mBHbQHaFa?r=0&rs=1&pid=ImgDetMain&cb=idpwebp2&o=7&rm=3">
+      </div>
+    </div>
+  </section>
+
+  <section class="hire-me">
+    <div class="hire-me-content">
+      <h2>Have a project in mind?</h2>
+      <p>Let’s work together to make something great. I’m available for freelance or full-time roles.</p>
+      <a href="#contact" class="hire-me-btn">Hire Me</a>
+    </div>
+  </section>
+
+<section class="projects" id="projects">
+  <div class="projects-header">
+    <h2 class="underline-on-scroll">Featured Projects</h2>
+    <p>A few highlights of my recent work</p>
+  </div>
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-image">
+        <img src="https://img.freepik.com/premium-photo/organized-project-management-smartphone-screen-with-task-lists-deadlines_34950-35665.jpg" alt="Project 1">
+      </div>
+      <div class="project-content">
+        <h3>Note Taking App</h3>
+        <p>HTML, CSS, JavaScript</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image">
+        <img src="https://static.vecteezy.com/system/resources/previews/018/246/021/original/studying-book-illustration-free-png.png" alt="Project 2">
+      </div>
+      <div class="project-content">
+        <h3>Study Tracker</h3>
+        <p>React, CSS Modules</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image">
+        <img src="https://static.vecteezy.com/system/resources/previews/002/555/325/non_2x/to-do-list-on-the-screen-vector.jpg" alt="Project 3">
+      </div>
+      <div class="project-content">
+        <h3>To-Do List</h3>
+        <p>HTML, CSS, JS</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image">
+        <img src="https://th.bing.com/th/id/OIP.9EfdRThsp25nAVRZHA5O2wAAAA" alt="Project 4">
+      </div>
+      <div class="project-content">
+        <h3>Portfolio Site</h3>
+        <p>React, Tailwind CSS</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image">
+        <img src="https://th.bing.com/th/id/OIP.R4LSfnBI0EVns_-FYuOVTgAAAA" alt="Project 5">
+      </div>
+      <div class="project-content">
+        <h3>Landing Page</h3>
+        <p>HTML, SCSS</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image">
+        <img src="https://th.bing.com/th/id/OIP.BQtkS4R8jUWOFNMTXgb9-gHaFS" alt="Project 6">
+      </div>
+      <div class="project-content">
+        <h3>Weather App</h3>
+        <p>API, JavaScript</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section class="contact" id="contact">
+    <div class="contact-content">
+      <h2 class="underline-on-scroll">Contact Me</h2>
+      <p>Have a question or want to work together? Fill out the form below and I’ll get back to you soon!</p>
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Your Email" required />
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+          <small class="error-message"></small>
+        </div>
+        <button type="submit" class="contact-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">Daniel Ober</div>
+      <nav class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-socials">
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 Daniel Ober. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
